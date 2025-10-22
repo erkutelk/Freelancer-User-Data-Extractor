@@ -44,7 +44,9 @@ Kullanıcı, siteye kendi kullanıcı adı ve şifresiyle giriş yapar. Ardında
 ---
 
 ## Uygulama Arayüzü
-
 Aşağıda uygulamanın arayüzüne ait örnek ekran görüntüleri yer almaktadır:
+<img width="1200" height="1200" alt="1" src="https://github.com/user-attachments/assets/2be958e9-bcad-4eea-b35a-78be74f30738" />
+<img width="1200" height="1200" alt="2" src="https://github.com/user-attachments/assets/00bf758f-dc17-4a4a-8dde-0717fd1f7ce8" />
+<img width="1200" height="1200" alt="3" src="https://github.com/user-attachments/assets/6b415f60-ec83-4746-8c8a-1d7e1b72e3e6" />
 
 
