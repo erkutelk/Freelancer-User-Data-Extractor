@@ -1,0 +1,25 @@
+# Python cache dosyaları
+__pycache__/
+*.pyc
+*.xlsx
+app.log
+
+# Kullanıcı bilgilerini içinde tutan json dosyası
+*.json
+
+# Excel dosyaları
+*.xlsx
+
+# PyQt veya Qt Designer UI dosyaları
+*.ui
+
+# PyInstaller veya diğer paketleme araçları
+/dist/
+/build/
+*.spec
+
+# İcon
+*.ico
+
+# Freelencer projesi olduğu için gizlilik nedeni ile veremeketeyim.
+page_object.py
